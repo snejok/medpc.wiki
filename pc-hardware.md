@@ -15,3 +15,5 @@ Eth: RTL 8111H 1 Gbit/s
 Keyboard: OKLICK 180M
 
 Mouse: OKLICK 145M
+
+[[Подробнее|pc-hardware-detail]]
