@@ -18,3 +18,7 @@
 Выводить уникальный идентификатор, чтобы не мучиться с русский языком:
 
 `/opt/cprocsp/bin/amd64/csptest -keyset -enum_cont -verifycontext -fqcn -machine`
+
+Скопировать контейнер в "реестр":
+
+`/opt/cprocsp/bin/amd64/csptestf -keycopy -contsrc '\\.\Aktiv Co. Rutoken S 00 00\SCARD\rutoken_2ee33d70\0A00\9255' -contdest '\\.HDIMAGE\my_private_cont`
