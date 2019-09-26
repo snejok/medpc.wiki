@@ -54,3 +54,5 @@ wine cons.exe /LINUX /yes
 Отредактировать ярлык ConsultanPlus на рабочем столе AltLinux, добавив в ключи `/LINUX /yes`:
 
 ![image](https://user-images.githubusercontent.com/812341/65700588-9581da00-e088-11e9-8577-a7357a17efbf.png)
+
+Консультант установлен
