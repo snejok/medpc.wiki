@@ -14,7 +14,7 @@ sed 's/^HOSTNAME=.*/HOSTNAME=localhost.localdomain/' -i /etc/sysconfig/network
 reboot (перезагружаем ПК)
 ```
 
-# Проблемы с доступом к [[системе управления|https://ru.wikipedia.org/wiki/SaltStack]]:
+# Проблемы с доступом к системе управления/обновления:
 
 1. С ПК не резолвится ДНС-имя `config.medtatar`, как проверить и какой результат должен быть:
 ```
