@@ -13,3 +13,24 @@ echo > /etc/salt/minion_id
 sed 's/^HOSTNAME=.*/HOSTNAME=localhost.localdomain/' -i /etc/sysconfig/network
 reboot (перезагружаем ПК)
 ```
+
+# Проблемы с доступом к [[системе управления|https://ru.wikipedia.org/wiki/SaltStack]]:
+
+1. С ПК не резолвится ДНС-имя `config.medtatar`, как проверить и какой результат должен быть:
+```
+# nslookup config.medtatar
+Server:         127.0.0.1
+Address:        127.0.0.1#53
+
+Non-authoritative answer:
+Name:   config.medtatar
+Address: 10.196.1.132
+```
+
+2. Фаерволл блочит TCP трафик на порты 4505 и 4506 к серверу 10.196.1.132, как проверить и какой результат должен быть:
+```
+# telnet 10.196.1.132 4505
+Trying 10.196.1.132...
+Connected to 10.196.1.132.
+Escape character is '^]'.
+```
