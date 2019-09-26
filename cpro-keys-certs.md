@@ -21,4 +21,4 @@
 
 Скопировать контейнер в "реестр":
 
-`/opt/cprocsp/bin/amd64/csptestf -keycopy -contsrc '\\.\Aktiv Co. Rutoken S 00 00\SCARD\rutoken_2ee33d70\0A00\9255' -contdest '\\.HDIMAGE\my_private_cont`
+`/opt/cprocsp/bin/amd64/csptestf -keycopy -contsrc '\\.\Aktiv Co. Rutoken S 00 00\SCARD\rutoken_2ee33d70\0A00\9255' -contdest '\\.\HDIMAGE\my_private_cont`
