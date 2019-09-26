@@ -3,21 +3,21 @@
 ## Подключение сетевой папки Windows к Linux (через закладки)
 
 1. Открываем "Мой Компьютер" и вбиваем адрес сетевой папки вот так:
-`smb://10.112.31.155/обменник/`
+`smb://10.10.10.155/обменник/`
 
-![photo_2019-09-19_11-31-56](https://user-images.githubusercontent.com/812341/65583956-d266a780-df88-11e9-98d6-662c5b4d2ba0.jpg)
+![1](https://user-images.githubusercontent.com/812341/65664339-cdb1fa00-e041-11e9-8354-bbe51160f2ad.jpg)
 
 2. Вводим учетные данные, либо подключаемся анонимно:
 
-![photo_2019-09-19_11-32-38](https://user-images.githubusercontent.com/812341/65584210-34bfa800-df89-11e9-8a28-06d401756e26.jpg)
+![2](https://user-images.githubusercontent.com/812341/65664361-db677f80-e041-11e9-956e-e93b91e45a3d.jpg)
 
 3. После открытия жмем правой кнопкой мыши слева на эту шару и выбираем "Создать закладку"
 
-![photo_2019-09-19_11-33-20](https://user-images.githubusercontent.com/812341/65584264-4a34d200-df89-11e9-817c-853a55026b59.jpg)
+![3](https://user-images.githubusercontent.com/812341/65664389-e7534180-e041-11e9-9e1b-eb61e05d735e.jpg)
 
 4. Она сохраняется в "Закладки":
 
-![photo_2019-09-19_11-33-40](https://user-images.githubusercontent.com/812341/65584350-6f294500-df89-11e9-988b-2a30e288d039.jpg)
+![4](https://user-images.githubusercontent.com/812341/65664447-03ef7980-e042-11e9-9931-c199dd5b9808.jpg)
 
 ## Ярлык на сетевую папку на рабочий стол
 
@@ -25,7 +25,7 @@
 2. Создать значок запуска
 3. В поле "Команда" пишем:
 ```
-Thunar smb://10.112.31.155/обменник/
+Thunar smb://10.10.10.155/обменник/
 ```
 
 ## Подключение к ПК с Windows машины по сети
