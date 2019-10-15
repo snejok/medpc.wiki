@@ -16,7 +16,10 @@
 
 ## Драйвера принтеров
 
-| Принтер     | Подходящий драйвер |
-|-------------|--------------------|
+| Принтер         | Подходящий драйвер |
+|-----------------|--------------------|
 |Kyocera P2335|Kyocera P2000 Foomatic/laserjet|
 ||Kyocera P2035|
+|||
+|Xerox Phaser 3160B|Xerox Phaser 3160N Foomatic/hpijs-pcl5c|
+||Xerox Phaser 3160N Foomatic/pxlcolor|
