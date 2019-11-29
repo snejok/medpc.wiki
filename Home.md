@@ -18,6 +18,8 @@
 
 [[Сканеры|scanners]]
 
+[[Сайт сахарного диабета https://dm.astonconsulting.ru/ | diabetes]]
+
 WINE:
 
 [[Консультант+|wine-consultant]]
