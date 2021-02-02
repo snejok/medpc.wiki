@@ -20,6 +20,8 @@
 
 [[Сайт сахарного диабета https://dm.astonconsulting.ru/ | diabetes]]
 
+[[OpenVPN|OpenVPN]]
+
 WINE:
 
 [[Консультант+|wine-consultant]]
