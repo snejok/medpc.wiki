@@ -32,16 +32,20 @@
 
 `wine 'C:\Windows\Microsoft.NET\Framework\v4.0.30319\RegAsm.exe' /registered GostCryptography.dll`
 
-8. Удаляем непатченный wine:
+8. Получаем права пользователя root:
+
+`su -` 
+
+9. Удаляем непатченный wine:
 
 `apt-get remove libwine`
 
-9. Скачиваем и распаковываем [[архив|http://10.196.1.129/.pcstuff/wine/wine-4.9.1-cpro.tar.gz]] с патченным wine, переходим в каталог и ставим три пакета:
+10. Скачиваем и распаковываем [[архив|http://10.196.1.129/.pcstuff/wine/wine-4.9.1-cpro.tar.gz]] с патченным wine, переходим в каталог и ставим три пакета, так же от пользователя root:
 
 `cd /home/user/Загрузки/wine-4.9.1-cpro/`
 
 `rpm -Uvh libwine-4.9.1-alt0.M80C.1.1.i586.rpm libwine-gl-4.9.1-alt0.M80C.1.1.i586.rpm wine-4.9.1-alt0.M80C.1.1.i586.rpm`
 
-10. Открываем Пуск - Инструменты - Инструменты CryptoPro и импортируем [[сертификат|https://lk-test.fss.ru/cert.html]] ФСС
+11. Открываем Пуск - Инструменты - Инструменты CryptoPro и импортируем [[сертификат|https://lk-test.fss.ru/cert.html]] ФСС
 
-11. На рабочем столе запускаем ярлык ФСС ЭРС и пробуем работать
+12. На рабочем столе запускаем ярлык ФСС ЭРС и пробуем работать
