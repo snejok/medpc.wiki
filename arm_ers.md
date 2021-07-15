@@ -28,7 +28,7 @@
 
 7. Регистрируем библиотеку подписи в .NET:
 
-`cd ~/.wine/drive_c/FssTools/`
+`cd ~/.wine/drive_c/FssArmErs/`
 
 `wine 'C:\Windows\Microsoft.NET\Framework\v4.0.30319\RegAsm.exe' /registered GostCryptography.dll`
 
