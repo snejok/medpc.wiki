@@ -24,13 +24,13 @@ Address:        127.0.0.1#53
 
 Non-authoritative answer:
 Name:   config.medtatar
-Address: 10.196.1.132
+Address: 10.11.128.211
 ```
 
 2. Фаерволл блочит TCP трафик на порты 4505 и 4506 к серверу 10.196.1.132, как проверить и какой результат должен быть:
 ```
-# telnet 10.196.1.132 4505
-Trying 10.196.1.132...
-Connected to 10.196.1.132.
+# telnet 10.11.128.211 4505
+Trying 10.11.128.211...
+Connected to 10.11.128.211.
 Escape character is '^]'.
 ```
