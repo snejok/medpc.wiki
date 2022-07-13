@@ -8,7 +8,7 @@
 
 2. меняем расширение с `.ovpn` на `.conf`
 3. под пользователем root кладем этот файл в `/etc/openvpn/client/`
-4. в этом же каталоге создаем текстовый файл `proxy-auth.txt`, в нем две строки, первая логин от `i.tatar.ru`, вторая пароль
+4. в этом же каталоге создаем текстовый файл `proxy-auth.txt`, в нем две строки, первая логин от `i.tatar.ru` в формате GOVTATAR\myuser, вторая пароль
 5. `systemctl enable openvpn-client@client-47`
 6. `systemctl start openvpn-client@client-47`
 7. не забываем добавить адрес сервера в [[исключения прокси|https://github.com/snejok/medpc/wiki/first-start]] и перезагрузиться
