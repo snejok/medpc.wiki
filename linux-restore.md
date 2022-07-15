@@ -1,6 +1,7 @@
 # Как восстановить оригинальный ALT SP 8 идущий в поставке с ПК
 
 * С помощью usbit.zip делаем из этого загрузочную флешку http://10.11.128.115/doc/ICL-pc/clonezilla-live-2.7.2-39-amd64.iso
-* Скачиваем http://10.11.128.115/doc/ICL-pc/ICL-pc-clonezilla-backup-original.zip
+* * Для ПК скачиваем http://10.11.128.115/doc/ICL-pc/ICL-pc-clonezilla-backup-original.zip
+* * Для моноблока скачиваем http://10.11.128.115/doc/ICL-pc/ICL-monoblock-clonezilla-backup-original.zip
 * Распаковываем и расшариваем
 * Натравливаем CloneZilla на каталог, в котором лежит каталог с распакованным бэкапом. Например: ```\\myserver\share\icl-pc\(куча непонятных файлов)```, то в CloneZilla нужно указывать путь к каталогу ```share```
