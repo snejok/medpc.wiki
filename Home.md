@@ -30,7 +30,7 @@ WINE:
 
 [[АРМ ЭРС|arm_ers]]
 
-[[AIDSNET]aidsnet]
+[[AIDSNET|aidsnet]
 
 LDAP:
 
