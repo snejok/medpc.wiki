@@ -30,6 +30,8 @@ WINE:
 
 [[АРМ ЭРС|arm_ers]]
 
+[[AIDSNET]aidsnet]
+
 LDAP:
 
 [[Не открываются документы из сетевой папки, не работает команда su -|wheel-and-fuse]]
