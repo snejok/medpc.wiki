@@ -14,7 +14,11 @@
 Пароль: ваш пароль (при нажатии ПРИМЕНИТЬ он исчезнет из поля, но сохранится как надо)
 Не использовать прокси для: 10.*, *.tatar.ru, *.tatarstan.ru, qms-web.rkbrt.ru
 ```
-:warning: Для применения настроек прокси необходимо **перезагрузиться**
+:warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning:
+
+Для применения настроек прокси необходимо **перезагрузиться**
+
+:warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning:
 
 ## Firefox
 
