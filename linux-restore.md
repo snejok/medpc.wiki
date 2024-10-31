@@ -10,5 +10,4 @@
 
 ### Старые ссылки:
 * Для ПК: http://10.11.128.115/doc/ICL-pc/ICL-pc-clonezilla-backup-original.zip
-* Для моноблока: http://10.11.128.115/doc/ICL-pc/ICL-monoblock-clonezilla-backup-original.zip
 * Для ПК ЦАМИ скачиваем http://10.11.128.115/doc/ICL-pc-CAMI/ICL-PC-CAMI-clonezilla-backup-original.zip
