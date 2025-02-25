@@ -7,6 +7,8 @@
 
 * Более подробная инструкция: https://github.com/Maiones/wiki/wiki/%D0%92%D0%BE%D1%81%D1%81%D1%82%D0%B0%D0%BD%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%B0-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-clonezilla
 
+* В случае проблем с загрузкой clonezilla на старых пк: берём свежий rufus, пишем на флешку клонзиллу с образа, только когда предложит выбираем режим dd вместо iso
+
 
 ### Старые ссылки:
 * Для ПК: http://10.11.128.115/doc/ICL-pc/ICL-pc-clonezilla-backup-original.zip
