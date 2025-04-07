@@ -53,6 +53,7 @@ nano /etc/samba/sambacreds
 
 username=ivanov
 password=ivanov
+domain=domain_or_workgroupname
 ```
 
 Для защиты информации, установить права на файл, доступ только владельцу:
