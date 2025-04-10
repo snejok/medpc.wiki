@@ -38,7 +38,7 @@
 
 :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning:
 
-В wine есть баг, из-за которого не в АРМ ФСС/ЭРС и остальных программах на той же платформе, не видно доп панельки с кнопками
+В wine есть баг, из-за которого в АРМ ФСС/ЭРС и в остальных программах на той же платформе, не видно доп. панельки с кнопками.
 Чтобы она появилась - нужно уменьшать ширину окна АРМ ФСС, пока панелька не появится
 
 :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning:
