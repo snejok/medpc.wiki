@@ -37,6 +37,8 @@
 9. На рабочем столе запускаем ярлык ФСС ЭРС и пробуем работать
 
 :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning:
+
 В wine есть баг, из-за которого не в АРМ ФСС/ЭРС и остальных программах на той же платформе, не видно доп панельки с кнопками
 Чтобы она появилась - нужно уменьшать ширину окна АРМ ФСС, пока панелька не появится
+
 :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning:
